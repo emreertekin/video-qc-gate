@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-qc-gate"
+version = "0.1.0"
+description = "Automated pre-delivery QC gate for rendered/AI-generated videos: static shots, loudness, noise-like audio, A/V sync, OCR text and diacritics checks."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Emre Ertekin" }]
+dependencies = ["numpy", "opencv-python-headless", "Pillow"]
+keywords = ["video", "qc", "quality-control", "ffmpeg", "loudness", "remotion", "ai-video", "ci"]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Multimedia :: Video", "Environment :: Console"]
+
+[project.scripts]
+video-qc-gate = "video_qc_gate.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/emreertekin/video-qc-gate"
+
+[tool.setuptools.package-data]
+video_qc_gate = ["ocr_frames.ps1"]
