@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Automated pre-delivery QC gate for rendered/AI-generated videos: static shots, loudness, noise-like audio, A/V sync, OCR text and diacritics checks."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "Emre Ertekin" }]
 dependencies = ["numpy", "opencv-python-headless", "Pillow"]
 keywords = ["video", "qc", "quality-control", "ffmpeg", "loudness", "remotion", "ai-video", "ci"]
