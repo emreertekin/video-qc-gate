@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "video-qc-gate"
-version = "0.1.0"
+version = "0.1.1"
 description = "Automated pre-delivery QC gate for rendered/AI-generated videos: static shots, loudness, noise-like audio, A/V sync, OCR text and diacritics checks."
 readme = "README.md"
 license = "MIT"

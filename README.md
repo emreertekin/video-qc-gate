@@ -47,7 +47,7 @@ Exit code `0` = no FAIL. WARNs should be justified in one line in your delivery 
 
 ## Status
 
-0.1.0 — extracted from a production video pipeline where it gates every delivery. Issues and PRs welcome.
+0.1.1 — extracted from a production video pipeline where it gates every delivery. Issues and PRs welcome.
 
 ## License
 
