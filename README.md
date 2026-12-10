@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/emreertekin/video-qc-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/emreertekin/video-qc-gate/actions/workflows/ci.yml) [![PyPI](https://img.shields.io/pypi/v/video-qc-gate)](https://pypi.org/project/video-qc-gate/)
 
+![video-qc-gate catching a frozen shot and a silent audio track](docs/demo.jpg)
+
 An automated **pre-delivery quality gate** for rendered and AI-generated videos.
 Run it on the exact file you are about to ship; it exits non-zero when something measurable is wrong,
 so it can block a render pipeline or CI job before a human ever has to watch a broken cut.
